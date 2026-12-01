@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b26">
+  <title>Festival da Tainha - Tradição à Beira-Mar</title>
+  <meta name="description" content="A celebração da gastronomia local, da cultura e da vida à beira-mar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="Página inicial">
+      <img class="brand-mark" src="assets/logo-festa-da-tainha.png" alt="Festa da Tainha">
+      <span>Festival da Tainha</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Abrir menu</span>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Navegação principal">
+      <a href="#festival">O festival</a>
+      <a href="#gastronomia">Gastronomia</a>
+      <a href="#tradicao">Tradição</a>
+      <a href="#filantropias">Filantropias</a>
+      <a href="#localizacao">Localização</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Mesa de refeições à beira-mar"></div>
+      <div class="hero-overlay"></div>
+      <div class="sea-light"></div>
+      <div class="bubbles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="fish fish-one" aria-hidden="true"><i></i></div>
+      <div class="fish fish-two" aria-hidden="true"><i></i></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Uma celebração da costa</p>
+        <h1 id="hero-title">Sabor que nasce do mar.</h1>
+        <p class="hero-copy">A Festa da Tainha do Guarujá celebra a cultura, a gastronomia e as tradições ligadas à pesca artesanal. Em sua 43ª edição, o evento reafirma sua importância como uma tradição da cidade, reunindo moradores e visitantes em um ambiente de confraternização, lazer e solidariedade, com sabores que valorizam a identidade local.</p>
+      </div>
+    </section>
+
+    <section class="festival section" id="festival">
+      <div class="section-heading reveal">
+        <p class="kicker">Nossa essência</p>
+        <h2>Um encontro entre pessoas, mar e tradição.</h2>
+      </div>
+      <div class="festival-grid">
+        <article class="story-card story-card-main reveal" data-tilt>
+          <div class="story-image"></div>
+          <div class="story-content">
+            <p class="kicker">Sobre a festa</p>
+            <h3>Uma celebração que valoriza a nossa cultura.</h3>
+                <p>A Festa da Tainha celebra a chegada da tainha à costa durante a temporada da pesca. Pescadores, famílias, restaurantes e visitantes se reunem para valorizar a cultura pesqueira e os sabores da região.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gastronomy" id="gastronomia">
+      <div class="gastronomy-bubbles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="gastronomy-fish gastronomy-fish-one" aria-hidden="true"><i></i></div>
+      <div class="gastronomy-fish gastronomy-fish-two" aria-hidden="true"><i></i></div>
+      <div class="gastronomy-content reveal">
+        <p class="kicker">Gastronomia</p>
+        <h2>Da pesca artesanal à sua mesa.</h2>
+        <div class="gastronomy-image" role="img" aria-label="Prato preparado com ingredientes frescos"></div>
+        <div class="gastronomy-copy">
+          <p>Durante a migração, comunidades locais pescam a tainha de forma artesanal, respeitando o ciclo natural do peixe. O pescado chega fresco aos restaurantes e cozinhas da região.</p>
+          <p>Assada ou grelhada, a tainha é servida com ingredientes tradicionais catarinenses. Na festa, receitas familiares convivem com novas propostas dos cozinheiros locais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tradition section" id="tradicao">
+      <div class="tradition-content reveal">
+        <p class="kicker">Tradição</p>
+        <h2>Memória, conhecimento e respeito pelo mar.</h2>
+        <p>A tradição foi construída pelas comunidades do litoral catarinense e passada de geração em geração. Saber ler o tempo, a maré e os caminhos do peixe faz parte dessa herança.</p>
+        <p>Redes artesanais, embarcações, receitas familiares e encontros à beira-mar mantêm viva a memória dos pescadores e o vínculo entre cultura e natureza.</p>
+      </div>
+      <div class="tradition-image reveal" data-tilt role="img" aria-label="Comunidade e tradição pesqueira"></div>
+    </section>
+
+    <section class="philanthropy section" id="filantropias" aria-labelledby="philanthropy-title">
+      <div class="philanthropy-inner">
+        <div class="philanthropy-heading reveal">
+          <p class="kicker">Projetos sociais</p>
+          <h2 id="philanthropy-title">Uma festa que também <span>faz o bem</span></h2>
+          <p>Toda a arrecadação da Festa da Tainha é destinada a projetos sociais do Lions Clube de Guarujá-Sul, ajudando moradores em situação de vulnerabilidade e fortalecendo a solidariedade na comunidade.</p>
+        </div>
+        <div class="philanthropy-grid">
+          <article class="philanthropy-card reveal">
+            <div class="philanthropy-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="23" cy="10" r="5" fill="currentColor"/>
+                <path d="M21 19h12l7 10h10v6H37l-7-8-4 12h11l7 13h-7l-5-8H20a7 7 0 0 1-6.7-9l5.2-15A7 7 0 0 1 21 19Z" fill="currentColor"/>
+                <path d="M20 42a13 13 0 1 0 24 6" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Empréstimo de equipamentos</h3>
+            <p>Empréstimo gratuito de cadeiras de rodas, cadeiras de banho, muletas e bengalas.</p>
+          </article>
+          <article class="philanthropy-card reveal">
+            <div class="philanthropy-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="19" cy="32" r="13" stroke="currentColor" stroke-width="5"/>
+                <circle cx="45" cy="32" r="13" stroke="currentColor" stroke-width="5"/>
+                <path d="M32 30h-6m32 0h-4" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Banco de óculos</h3>
+            <p>Fornecimento gratuito de óculos de grau para pessoas que precisam.</p>
+          </article>
+          <article class="philanthropy-card reveal">
+            <div class="philanthropy-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M9 34h46l-4 21H13L9 34Z" fill="currentColor"/>
+                <path d="m17 31-4-10a5 5 0 0 1 9-4l8 14m6 0 3-16h12v16" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M26 44h12" stroke="#f6c900" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Doações solidárias</h3>
+            <p>Distribuição de cestas básicas e fraldas infantis e geriátricas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="location section" id="localizacao" aria-labelledby="location-title">
+      <div class="location-inner">
+        <div class="location-heading reveal">
+          <p class="kicker">Como chegar</p>
+          <h2 id="location-title">A festa te espera.</h2>
+          <p>Estamos te esperando no Guarujá para celebrar a tradição e os sabores da nossa costa.</p>
+        </div>
+        <div class="location-layout">
+          <div class="location-info reveal">
+            <p class="location-label">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              Guarujá · São Paulo
+            </p>
+            <h3>Lions Clube de Guarujá</h3>
+            <p class="location-address">Av. Vicente de Carvalho, 275 – Jardim Boa Esperança / Jardim Santana, distrito de Vicente de Carvalho, Guarujá - SP.</p>
+            <a class="location-button" href="https://www.google.com/maps/place/Lions+Clube+de+Guaruj%C3%A1-Sul/@-23.9587758,-46.2873265,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce0182ec193161:0xcbda5eaee302a7ca!8m2!3d-23.9587807!4d-46.2847516!16s%2Fg%2F1tgtgm9g?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+              <span>Abrir no Google Maps</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <div class="location-features">
+              <div class="location-feature">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h13A2.5 2.5 0 0 1 21 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5v-9Z" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M7 5v3m10-3v3M7 16v3m10-3v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <span>Entrada gratuita</span>
+              </div>
+              <div class="location-feature">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 22s7-6.2 7-13a7 7 0 1 0-14 0c0 6.8 7 13 7 13Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  <circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+                <span>Fácil acesso</span>
+              </div>
+              <div class="location-feature">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20m17 0v-1.5a4 4 0 0 0-3-3.87M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8-7.7a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Ambiente familiar</span>
+              </div>
+            </div>
+          </div>
+          <div class="location-map reveal">
+          <iframe
+            title="Mapa de localização do Lions Clube de Guarujá"
+            src="https://www.google.com/maps?q=-23.9587807%2C-46.2847516&amp;z=17&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="section-heading reveal">
+        <p class="kicker">Perguntas frequentes</p>
+        <h2>Tire as suas dúvidas também!</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details>
+          <summary>A entrada é gratuita?<span>+</span></summary>
+          <p>Sim, a entrada é gratuita.</p>
+        </details>
+        <details>
+          <summary>Tem estacionamento?<span>+</span></summary>
+          <p>Não há estacionamento interno amplo para o público durante a Festa da Tainha no Lions Clube Guarujá, pois o espaço do clube é usado para a estrutura do evento.</p>
+        </details>
+        <details>
+          <summary>Onde acontece a Festa da Tainha?<span>+</span></summary>
+          <p>Na sede do Lions Clube de Guarujá, localizada na Av. Vicente de Carvalho, 275 – Jardim Boa Esperança / Jardim Santana, distrito de Vicente de Carvalho, Guarujá - SP.</p>
+        </details>
+        <details>
+          <summary>Quais são as datas?<span>+</span></summary>
+          <p>Nos dias 4, 5, 11, 12, 18, 19, 25 e 26 de julho de 2026 e nos dias 1 e 2 de agosto de 2026.</p>
+        </details>
+        <details>
+          <summary>Quais são os horários?<span>+</span></summary>
+          <p>Sábados a partir das 20h e domingos a partir das 12h.</p>
+        </details>
+        <details>
+          <summary>Tem espaço para crianças?<span>+</span></summary>
+          <p>Sim, o evento conta com Espaço Kids com brinquedos para as crianças.</p>
+        </details>
+        <details>
+          <summary>Posso levar meu pet?<span>+</span></summary>
+          <p>Como o evento acontece em um salão fechado e movimentado com serviço de alimentação, a entrada de animais costuma ser restrita (exceto cães-guia, garantidos por lei).</p>
+        </details>
+        <details>
+          <summary>Qual o valor do Kit Tainha?<span>+</span></summary>
+          <p>O prato completo de tainha assada na brasa custa R$ 140,00.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#top">
+      <img class="brand-mark" src="assets/logo-festa-da-tainha.png" alt="Festa da Tainha">
+      <span>Festival da Tainha</span>
+    </a>
+    <p>Uma celebração feita à beira-mar.</p>
+    <div class="footer-links">
+      <a href="#festival">Sobre</a>
+      <a href="#gastronomia">Gastronomia</a>
+      <a href="#faq">Contato</a>
+    </div>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
